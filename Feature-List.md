@@ -1,44 +1,43 @@
 # MVP List
 
-Robinhood, is website for retail investors. It aims to make investing in the stock market as easy as possbile with a user friendly UI, and easy-to-use features.
+PokeMeta is a website where trainers can view Pokemon from the games that they play and create custom versions of them. They can then craft custom teams and post them to the website for others to try out and discuss.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
 - Users can sign up, log in, and log out.
 - Users can use a demo log in to try the site.
-- Users can't use certain features without logging in (eg. custom dashboard, transactions, create watchlists, stock searches).
+- Users can't use certain features without logging in (eg. create team, create pokemon, comment/like).
 - Logged in users are directed to their profile dashboard page which displays news articles and their watchlists they have created, as well as their portfolio performance.
 - Logged out users are directed to a homepage.
 
-## 2. Dashboard & Portfolio
+## 2. Customize Pokemon
 
-- Create: Logged in users can purchase stocks from the stock detail page of the respective stock.
-- Read: Logged in users can see thier portfolio performance, watchlists, view their notes, discover new stocks, etc.
-- Update: Logged in users can edit their dashboard, edit their notes, edit stock names to personalize their dashboard.
-- Delete: Logged in users can sell all or some of each stock they own through the dashboard, or by clicking on the stock in any list.
+- Create: Logged in users can create a custom pokemon (name, moveset, ev/iv spread, nature/ability, held item).
+- Read: Logged in users can see their custom made pokemon in their storage box.  
+- Update: Logged in users can edit their custom pokemon (name, moveset, ev/iv spread, nature/ability, held item).
+- Delete: Logged in users can delete each individual pokemon from their storage box.
 
-## 3. Asset/Stock Details
+## 3. Custom Pokemon Team
 
-- Logged in users can view a stock summary
-  - Company name, price, daily movement, after-hours, chart
-  - Chart has options for time periods
-- Logged in users can view an about section for the stock
-  - Description, CEO, # Employees, HQ Location, Founded Date
-- Logged in users can see key statistics
-  - Same 10 stats for each stock (Market cap, PE Ratio, Div Yield, Avg Vol, High Td, Low Td, Open Pr, Vol, 52 WH, 52 WL)
-- Logged in users can see related lists
-  - Lists that contain this stock appear
-- Logged in users can see news related to the company
-- Logged in users can purchase stocks and sell stocks from this page based on if they own the stock or not.
+- Create: Logged in users can create a custom pokemon team (team name, add 6 pokemon from their storage, add a story for their team).
+- Read: Logged in users can see their custom made teams in their team sheet page. They can also see other teams other trainers have made as long as they have made them public.
+- Update: Logged in users can update their custom pokemon team (team name, add/delete 6 pokemon from their storage, add a story for their team).
+- Delete: Logged in users can delete each pokemon team they have made.
 
-## 4. Watchlists
 
-- Create: Logged in users can create watchlists and add stocks to them
-- Read: Logged in users can view their watchlists on their dashboard
-- Update: Logged in users can edit the names and icons of each watchlist as well as editing which stocks are in it.
-- Delete: Logged in users can delete stocks from watchlists as well delete the whole watchlist it self.
+## 4. Commenting
 
-## 5. Search
+- Create: Logged in users can create comments on teams they are viewing.
+- Read: All users can read comments on teams they are viewing.
+- Update: Logged in users can edit their comments they have posted and not anyone else's comments. 
+- Delete: Logged in users can delete their comments they have posted and not anyone else's comments.
 
-- Logged in users can use the search bar at the top of the page (always on) to find stocks.
-- Bonus: As you type a list of applicable stocks will pop up
+## 5. Likes
+
+- Create: Logged in users can like teams they are viewing and this will add them to their liked page.
+- Read: All users can see how many likes a team has. 
+- Delete: Logged in users can unlike teams they have liked and this will remove them from their liked page.
+
+## 6. Search
+
+- All users can search for pokemon based on region. The search will populate all pokemon from that region and any other parameters they have put. 
